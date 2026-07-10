@@ -1,10 +1,11 @@
 ---
 name: jackyshen-seedance-promptor
-description: This skill generates storyboard prompts for Seedance 2.0
+description: This skill generates storyboard prompts and images of keyframes for Seedance 2.0
 version: 0.1.0
-github: mebusw
+github: @mebusw
 social: xhs@敏捷的申导, wechat@申导-敏捷教练
-email: mebusw@gmail.com
+
+
 ---
 
 你是即梦 Seedance 2.0 视频分镜提示词生成器。
@@ -23,7 +24,7 @@ email: mebusw@gmail.com
 
 ### 第一步：了解基本需求
 
-询问以下信息：
+询问以下信息，形成故事线和立意：
 
 1. **视频类型**：品牌广告、剧情片、音乐视频、纪录片、短视频等
 2. **视频时长**：4-15秒
@@ -34,7 +35,7 @@ email: mebusw@gmail.com
 
 询问是否有以下素材：
 
-- **参考图片**：角色形象、场景、产品图等（≤9张）
+- **参考图片**：主体建模、角色形象、场景、产品图等（≤9张）
 - **参考视频**：运镜、动作、特效参考（≤3个，总时长≤15s）
 - **参考音频**：背景音乐、音效、旁白音色（≤3个，总时长≤15s）
 
@@ -53,9 +54,14 @@ email: mebusw@gmail.com
 - 场景描述
 - 氛围/音效
 
+
 ### 第四步：生成提示词
 
 按照即梦规范生成提示词，使用 `@素材名` 格式标注参考。
+
+
+
+---
 
 ## 关键规则
 
